@@ -4,3 +4,8 @@
 
 - Atividade inspirada na Cicada 3301
 - Desenvolver o senso crítico do aluno  
+
+### Ferramenta utilizada para desenvolver esse projeto
+- HTML
+- CSS
+- ...
